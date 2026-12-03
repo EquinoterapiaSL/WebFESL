@@ -16756,6 +16756,36 @@ a {
 
 /* Barra de navegación  */
 
+@media (max-width: 576px) {
+  section.menu .navbar-caption-wrap {
+    display: none !important;
+  }
+
+  section.menu .container {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    height: 64px !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+
+  section.menu .navbar-brand {
+    margin-right: 0 !important;
+    padding: 4px 0 !important;
+  }
+
+  section.menu .navbar-logo {
+    padding-left: 0.5rem !important;
+  }
+
+  section.menu .navbar-logo img {
+    height: 2.8rem !important;
+    width: auto !important;
+  }
+}
+
 /* Pie de página compacto (aplica a cid-vzckVgAmd9 y cid-vzclxSaLE0) */
 section[once="footers"] {
   padding-top: 0 !important;
